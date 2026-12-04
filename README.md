@@ -3,5 +3,5 @@ Hello, we are from Synth and we want to say thank you for using our products,
 such as the following: Synth Multifunction, SynthBits, Synth Arcade (MCWL, etc.), Synth USB, and more.
 -- December 4 2026, we are back.
 ___
-[Synth Homepage](https://synth.synth-here.workers.dev) &nbsp
+[Synth Homepage](https://synth.synth-here.workers.dev) &nbsp;
 [Open Projects](https://github.com/synthqol/open-projects/)
