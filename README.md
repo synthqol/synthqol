@@ -4,3 +4,4 @@ such as the following: Synth Multifunction, SynthBits, Synth Arcade (MCWL, etc.)
 -- December 4 2026, we are back.
 ___
 [Synth Homepage](https://synth.synth-here.workers.dev)
+[Open Projects](https://github.com/synthqol/open-projects/)
