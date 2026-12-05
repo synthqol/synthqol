@@ -4,7 +4,7 @@ such as the following: Synth Multifunction, SynthBits, Synth Arcade (MCWL, etc.)
 ___
 Think outside the box.
 <br>
-December 4 2026: We are back.
+We are officially back, more info on our upcoming new blog.
 ___
 [Synth Homepage](https://synth.synth-here.workers.dev)
 <br>
